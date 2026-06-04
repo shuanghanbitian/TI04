@@ -1,0 +1,326 @@
+//#############################################################################
+//
+// FILE:   buck_clatask.cla
+//
+// TITLE:  CLA Task file
+//
+//#############################################################################
+// $TI Release: TIDM_02011 v2.00.02.00 $
+// $Release Date: Tue Aug 26 14:08:29 CDT 2025 $
+// Copyright: 2021 Texas Instruments Incorporated - http://www.ti.com/
+// * ALL RIGHTS RESERVED*
+//#############################################################################
+
+#include "buck.h"
+
+#ifdef BUCK_CONTROL_RUNNING_ON_CLA
+#ifdef BANK1
+
+// With --lfu_default=preserve, if "update" attribute is specified
+// on new variables, RTS lib does warm init of new variables
+// if "update" attribute is not specified on new variables, 
+// RTS lib does not do warm init of new variables
+
+#pragma RETAIN(BUCK_update_test_variable1_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable1_cla;
+
+#pragma RETAIN(BUCK_update_test_variable2_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable2_cla;
+
+#pragma RETAIN(BUCK_update_test_variable3_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable3_cla;
+
+#pragma RETAIN(BUCK_update_test_variable4_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable4_cla;
+
+#pragma RETAIN(BUCK_update_test_variable5_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable5_cla;
+
+#pragma RETAIN(BUCK_update_test_variable6_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable6_cla;
+
+#pragma RETAIN(BUCK_update_test_variable7_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable7_cla;
+
+#pragma RETAIN(BUCK_update_test_variable8_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable8_cla;
+
+#pragma RETAIN(BUCK_update_test_variable9_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable9_cla;
+
+#pragma RETAIN(BUCK_update_test_variable10_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable10_cla;
+
+#pragma RETAIN(BUCK_update_test_variable11_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable11_cla;
+
+#pragma RETAIN(BUCK_update_test_variable12_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable12_cla;
+
+#pragma RETAIN(BUCK_update_test_variable13_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable13_cla;
+
+#pragma RETAIN(BUCK_update_test_variable14_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable14_cla;
+
+#pragma RETAIN(BUCK_update_test_variable15_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable15_cla;
+
+#pragma RETAIN(BUCK_update_test_variable16_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable16_cla;
+
+#pragma RETAIN(BUCK_update_test_variable17_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable17_cla;
+
+#pragma RETAIN(BUCK_update_test_variable18_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable18_cla;
+
+#pragma RETAIN(BUCK_update_test_variable19_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable19_cla;
+
+#pragma RETAIN(BUCK_update_test_variable20_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable20_cla;
+
+#pragma RETAIN(BUCK_update_test_variable21_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable21_cla;
+
+#pragma RETAIN(BUCK_update_test_variable22_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable22_cla;
+
+#pragma RETAIN(BUCK_update_test_variable23_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable23_cla;
+
+#pragma RETAIN(BUCK_update_test_variable24_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable24_cla;
+
+#pragma RETAIN(BUCK_update_test_variable25_cla)
+volatile float32_t __attribute__((update)) BUCK_update_test_variable25_cla;
+
+#ifdef SEVENTYFIVE_UPDATEVARIABLES
+
+#pragma RETAIN(BUCK_update_test_variable26_cla)
+volatile float32_t BUCK_update_test_variable26_cla;
+
+#pragma RETAIN(BUCK_update_test_variable27_cla)
+volatile float32_t BUCK_update_test_variable27_cla;
+
+#pragma RETAIN(BUCK_update_test_variable28_cla)
+volatile float32_t BUCK_update_test_variable28_cla;
+
+#pragma RETAIN(BUCK_update_test_variable29_cla)
+volatile float32_t BUCK_update_test_variable29_cla;
+
+#pragma RETAIN(BUCK_update_test_variable30_cla)
+volatile float32_t BUCK_update_test_variable30_cla;
+
+#pragma RETAIN(BUCK_update_test_variable31_cla)
+volatile float32_t BUCK_update_test_variable31_cla;
+
+#pragma RETAIN(BUCK_update_test_variable32_cla)
+volatile float32_t BUCK_update_test_variable32_cla;
+
+#pragma RETAIN(BUCK_update_test_variable33_cla)
+volatile float32_t BUCK_update_test_variable33_cla;
+
+#pragma RETAIN(BUCK_update_test_variable34_cla)
+volatile float32_t BUCK_update_test_variable34_cla;
+
+#pragma RETAIN(BUCK_update_test_variable35_cla)
+volatile float32_t BUCK_update_test_variable35_cla;
+
+#pragma RETAIN(BUCK_update_test_variable36_cla)
+volatile float32_t BUCK_update_test_variable36_cla;
+
+#pragma RETAIN(BUCK_update_test_variable37_cla)
+volatile float32_t BUCK_update_test_variable37_cla;
+
+#pragma RETAIN(BUCK_update_test_variable38_cla)
+volatile float32_t BUCK_update_test_variable38_cla;
+
+#pragma RETAIN(BUCK_update_test_variable39_cla)
+volatile float32_t BUCK_update_test_variable39_cla;
+
+#pragma RETAIN(BUCK_update_test_variable40_cla)
+volatile float32_t BUCK_update_test_variable40_cla;
+
+#pragma RETAIN(BUCK_update_test_variable41_cla)
+volatile float32_t BUCK_update_test_variable41_cla;
+
+#pragma RETAIN(BUCK_update_test_variable42_cla)
+volatile float32_t BUCK_update_test_variable42_cla;
+
+#pragma RETAIN(BUCK_update_test_variable43_cla)
+volatile float32_t BUCK_update_test_variable43_cla;
+
+#pragma RETAIN(BUCK_update_test_variable44_cla)
+volatile float32_t BUCK_update_test_variable44_cla;
+
+#pragma RETAIN(BUCK_update_test_variable45_cla)
+volatile float32_t BUCK_update_test_variable45_cla;
+
+#pragma RETAIN(BUCK_update_test_variable46_cla)
+volatile float32_t BUCK_update_test_variable46_cla;
+
+#pragma RETAIN(BUCK_update_test_variable47_cla)
+volatile float32_t BUCK_update_test_variable47_cla;
+
+#pragma RETAIN(BUCK_update_test_variable48_cla)
+volatile float32_t BUCK_update_test_variable48_cla;
+
+#pragma RETAIN(BUCK_update_test_variable49_cla)
+volatile float32_t BUCK_update_test_variable49_cla;
+
+#pragma RETAIN(BUCK_update_test_variable50_cla)
+volatile float32_t BUCK_update_test_variable50_cla;
+
+#pragma RETAIN(BUCK_update_test_variable51_cla)
+volatile float32_t BUCK_update_test_variable51_cla;
+
+#pragma RETAIN(BUCK_update_test_variable52_cla)
+volatile float32_t BUCK_update_test_variable52_cla;
+
+#pragma RETAIN(BUCK_update_test_variable53_cla)
+volatile float32_t BUCK_update_test_variable53_cla;
+
+#pragma RETAIN(BUCK_update_test_variable54_cla)
+volatile float32_t BUCK_update_test_variable54_cla;
+
+#pragma RETAIN(BUCK_update_test_variable55_cla)
+volatile float32_t BUCK_update_test_variable55_cla;
+
+#pragma RETAIN(BUCK_update_test_variable56_cla)
+volatile float32_t BUCK_update_test_variable56_cla;
+
+#pragma RETAIN(BUCK_update_test_variable57_cla)
+volatile float32_t BUCK_update_test_variable57_cla;
+
+#pragma RETAIN(BUCK_update_test_variable58_cla)
+volatile float32_t BUCK_update_test_variable58_cla;
+
+#pragma RETAIN(BUCK_update_test_variable59_cla)
+volatile float32_t BUCK_update_test_variable59_cla;
+
+#pragma RETAIN(BUCK_update_test_variable60_cla)
+volatile float32_t BUCK_update_test_variable60_cla;
+
+#pragma RETAIN(BUCK_update_test_variable61_cla)
+volatile float32_t BUCK_update_test_variable61_cla;
+
+#pragma RETAIN(BUCK_update_test_variable62_cla)
+volatile float32_t BUCK_update_test_variable62_cla;
+
+#pragma RETAIN(BUCK_update_test_variable63_cla)
+volatile float32_t BUCK_update_test_variable63_cla;
+
+#pragma RETAIN(BUCK_update_test_variable64_cla)
+volatile float32_t BUCK_update_test_variable64_cla;
+
+#pragma RETAIN(BUCK_update_test_variable65_cla)
+volatile float32_t BUCK_update_test_variable65_cla;
+
+#pragma RETAIN(BUCK_update_test_variable66_cla)
+volatile float32_t BUCK_update_test_variable66_cla;
+
+#pragma RETAIN(BUCK_update_test_variable67_cla)
+volatile float32_t BUCK_update_test_variable67_cla;
+
+#pragma RETAIN(BUCK_update_test_variable68_cla)
+volatile float32_t BUCK_update_test_variable68_cla;
+
+#pragma RETAIN(BUCK_update_test_variable69_cla)
+volatile float32_t BUCK_update_test_variable69_cla;
+
+#pragma RETAIN(BUCK_update_test_variable70_cla)
+volatile float32_t BUCK_update_test_variable70_cla;
+
+#pragma RETAIN(BUCK_update_test_variable71_cla)
+volatile float32_t BUCK_update_test_variable71_cla;
+
+#pragma RETAIN(BUCK_update_test_variable72_cla)
+volatile float32_t BUCK_update_test_variable72_cla;
+
+#pragma RETAIN(BUCK_update_test_variable73_cla)
+volatile float32_t BUCK_update_test_variable73_cla;
+
+#pragma RETAIN(BUCK_update_test_variable74_cla)
+volatile float32_t BUCK_update_test_variable74_cla;
+
+#pragma RETAIN(BUCK_update_test_variable75_cla)
+volatile float32_t BUCK_update_test_variable75_cla;
+
+#endif
+
+#endif
+#endif
+
+//
+// Task 1 - Title Here
+//
+// Description: Description/steps here.
+//
+//-----------------------------------------------------------------------------
+//
+__attribute__((interrupt))  void Cla1Task1 ( void )
+{
+
+    #if(CLA_DEBUG == 1)
+    __mdebugstop();
+    #endif
+    #ifdef BUCK_CONTROL_RUNNING_ON_CLA
+        BUCK_runIsr();
+    #endif
+    #if(CLA_DEBUG == 1)
+        __mdebugstop();
+    #endif
+
+}
+
+//-----------------------------------------------------------------------------
+//
+// Background Task
+//
+// Description: This is just a dummy task that sets and resets GPIO30. 
+// It is triggered by Timer1.
+// Note the following from the Potenza TRM:
+// "CPU-Timer Overflow Flag.
+// TIF indicates whether a timer overflow has happened since TIF was
+// last cleared. TIF is not cleared automatically and does not need to
+// be cleared to enable the next timer interrupt."
+// So the interrupt does not need to be cleared by the CLA ISR
+//
+//-----------------------------------------------------------------------------
+//
+__attribute__((interrupt("background")))  void Cla1BackgroundTask ( void )
+{
+
+    #if(CLA_DEBUG == 1)
+    __mdebugstop();
+    #endif
+    #ifdef BUCK_CONTROL_RUNNING_ON_CLA
+#ifdef SW_TRIG_CLA_BGND_TASK
+        while(1)
+        {
+#endif
+            BUCK_HAL_setProfilingGPIO3();
+            asm(" MNOP");
+            asm(" MNOP");
+            asm(" MNOP");
+            asm(" MNOP");
+            asm(" MNOP");
+            asm(" MNOP");
+            asm(" MNOP");
+            asm(" MNOP");
+            asm(" MNOP");
+            asm(" MNOP");
+            BUCK_HAL_resetProfilingGPIO3();
+#ifdef SW_TRIG_CLA_BGND_TASK
+        }
+#endif
+    #endif
+
+}
+
+
+//
+// End of File
+//
